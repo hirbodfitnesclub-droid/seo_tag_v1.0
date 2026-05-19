@@ -1,0 +1,6 @@
+{
+  "name": "ابزار هوشمند تولید تگ سئو",
+  "description": "استخراج خودکار H1 از نقشه‌های سایت و تولید تگ‌های مفهومی سئو با هوش مصنوعی جمینی برای آژانس‌های مسافرتی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
